@@ -1,0 +1,39 @@
+{
+  "id": "/periodic-table/",
+  "name": "周期表ゲーム",
+  "short_name": "周期表ゲーム",
+  "description": "出てくる元素記号を、空の周期表の正しい場所にクリックしていくゲーム。",
+  "lang": "ja",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "display_override": [
+    "fullscreen",
+    "standalone"
+  ],
+  "orientation": "any",
+  "background_color": "#f1f5f9",
+  "theme_color": "#f1f5f9",
+  "categories": [
+    "education",
+    "games"
+  ],
+  "icons": [
+    {
+      "src": "images/app/192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "images/app/512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "images/app/round.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
